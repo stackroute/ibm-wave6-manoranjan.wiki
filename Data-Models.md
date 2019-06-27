@@ -1,42 +1,71 @@
 ****Data models used in product 
-## **Home-Page**
-* Watch-Free
-* Join-Premium
-* Login
-##  **New-User**
-* Contact-Number
-* User-Name
-* Gender
-* Age
-* Interest
-## **User-Login**
-* Contact-Number
-* OTP
-## **Premium-Package**
-* Monthly
-* Quarterly
-* Half-Yearly
-* Yearly
+
+##  **User-Verification**
+Verify-User:{
+"Contact-Number":"Number",
+"OTP":""
+}
+##  **User-Information**
+User-Info:{ "User-Name":"String",
+ "Gender":"String",
+"Age":"Integer",
+"Interest":"String"
+}
 ## **Package-Payment**
-* Card-Holder-Name
-* Card-Number
-* Expiry-Date
-* CVV
-## **Producer-Profile**
-* Login-Id
-* Name
-* Contact-Number
-* Address
-* Bank-Account
-* Tax-Info
-## **Type-Selection**
-* Standalone
-* Episodic
+Payment:{
+"Card-Holder-Name":"String",
+"Card-Number":"String",
+"Expiry-Date":"Date",
+"CVV":"Number"
+}
+## **Producer-Details**
+Producer-Details:{
+"Login-Id":"String",
+"Producer-Name":"String",
+"Contact-Number":"Number",
+"Address":"String",
+"Bank-Account":"String",
+"Tax-Info":"String"
+}
 ## **Uploading-Details**
-* Catalogue
-* Cast&Crew
-* Video-Asset
-* Availability 
+Uploading-Details:{
+"Catalogue":{
+"Title":"String",
+"Category":"String",
+"Synopsis":"String",
+"Genre":"String",
+"Language":"string",
+"Release-Date":"Date",
+"Image":"byte[]"
+}
+Cast&Crew:{
+"Creator":"String"
+"Crew":{
+"Name"":"String",
+"Role":"String"
+}
+"Cast":{
+"Name":"String",
+"Character":"String"
+}
+}
+"Video-Asset":
+{"Video-File":
+{
+"Video":"File"
+}
+"Caption":{
+"Caption":"String",
+"Language":"String"
+}
+"Trailer":{
+"Trailer":"File"
+}
+}
+"Availability":
+{
+
+}
 ## **Stakeholder**
 * User
 * Producer
