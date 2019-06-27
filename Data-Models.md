@@ -1,31 +1,31 @@
 ****Data models used in product 
-# **New-User**
+##  **New-User**
 * Contact-Number
 * User-Name
 * Gender
 * Age
 * Interest
-# **User Login**
+## **User-Login**
 * Contact-Number
 * OTP
-# **Premium-Package**
+## **Premium-Package**
 * Monthly
 * Quarterly
 * Half-Yearly
 * Yearly
-# **Package-Payment**
+## **Package-Payment**
 * Card-Holder-Name
 * Card-Number
 * Expiry-Date
 * CVV
-# **Producer**
+## **Producer**
 * Login-Id
 * Name
 * Contact-Number
 * Address
 * Bank-Account
 * Tax-Info
-# **Stakeholder**
+## **Stakeholder**
 * User
 * Producer
 * Advertiser
