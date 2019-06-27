@@ -1,12 +1,14 @@
 Data models used in product 
 
-# **User**
+# **User Login**
 * User-Name
-* User-Id
 * Gender
 * Age
 * Contact-Number
+# Producer
 # **Stakeholder**
+* User
 * Producer
-* 
+* Advertiser
+* Government
 
