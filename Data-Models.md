@@ -1,4 +1,8 @@
 ****Data models used in product 
+## **Home-Page**
+* Watch-Free
+* Join-Premium
+* Login
 ##  **New-User**
 * Contact-Number
 * User-Name
@@ -18,13 +22,21 @@
 * Card-Number
 * Expiry-Date
 * CVV
-## **Producer**
+## **Producer-Profile**
 * Login-Id
 * Name
 * Contact-Number
 * Address
 * Bank-Account
 * Tax-Info
+## **Type-Selection**
+* Standalone
+* Episodic
+## **Uploading-Details**
+* Catalogue
+* Cast&Crew
+* Video-Asset
+* Availability 
 ## **Stakeholder**
 * User
 * Producer
