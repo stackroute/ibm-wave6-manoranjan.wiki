@@ -6,7 +6,8 @@ Verify-User:{
 "password":"********"
 }
 ##  **User-Information**
-User-Info:{ "Name":"Priya",
+User-Info:
+{ "Name":"Priya",
  "Gender":"Female",
 "Age":"24",
 "Interest":["Horror","comedy"]
