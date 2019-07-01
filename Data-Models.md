@@ -8,9 +8,13 @@ Verify-User:{
 ##  **User-Information**
 User-Info:
 { "Name":"Priya",
+
  "Gender":"Female",
+
 "Age":"24",
-"Interest":["Horror","comedy"]
+
+"Interest":["Horror","comedy"],
+
 "mobileNo":"8889996677",
 "emailId":"priya123@gmail.com",
 "password":"********"
