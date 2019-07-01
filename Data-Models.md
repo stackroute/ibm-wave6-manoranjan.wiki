@@ -2,14 +2,18 @@
 
 ##  **User-Verification**
 Verify-User:{
-"Contact-Number":"Number",
-"OTP":""
+"emailId":"priya123@gmail.com",
+"password":"********"
 }
 ##  **User-Information**
-User-Info:{ "User-Name":"String",
- "Gender":"String",
-"Age":"Integer",
-"Interest":"String"
+User-Info:{ "Name":"Priya",
+ "Gender":"Female",
+"Age":"24",
+"Interest":["Horror","comedy"]
+"mobileNo":"8889996677",
+"emailId":"priya123@gmail.com",
+"password":"********"
+
 }
 ## **Package-Payment**
 Payment:{
