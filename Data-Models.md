@@ -2,11 +2,15 @@
 
 ##  **User-Verification**
 Verify-User:{
+
 "emailId":"priya123@gmail.com",
+
 "password":"********"
+
 }
 ##  **User-Information**
 User-Info:
+
 { "Name":"Priya",
 
  "Gender":"Female",
@@ -16,23 +20,34 @@ User-Info:
 "Interest":["Horror","comedy"],
 
 "mobileNo":"8889996677",
+
 "emailId":"priya123@gmail.com",
+
 "password":"********"
 
 }
 ## **Package-Payment**
 Payment:{
+
 "Card-Holder-Name":"String",
+
 "Card-Number":"String",
+
 "Expiry-Date":"Date",
+
 "CVV":"Number"
 }
 ## **Producer-Details**
 Producer-Details:{
+
 "Login-Id":"String",
+
 "Producer-Name":"String",
+
 "Contact-Number":"Number",
+
 "Address":"String",
+
 "Bank-Account":"String",
 "Tax-Info":"String"
 }
