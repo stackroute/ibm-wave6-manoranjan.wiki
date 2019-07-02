@@ -1,13 +1,6 @@
 ****Data models used in product 
 
-##  **User-Verification**
-Verify-User:{
 
-"emailId":"priya123@gmail.com",
-
-"password":"********"
-
-}
 ##  **User-Information**
 User-Info:
 
@@ -26,68 +19,112 @@ User-Info:
 "password":"********"
 
 }
-## **Package-Payment**
-Payment:{
 
-"Card-Holder-Name":"Priya Sharma",
+##  **User-Verification**
+Login:{
 
-"Card-Number":"String",
+"emailId":"priya123@gmail.com",
 
-"Expiry-Date":"Date",
+"password":"********"
 
-"CVV":"Number"
 }
-## **Producer-Details**
-Producer-Details:{
 
-"Login-Id":"String",
+## **Package-Booking**
+Booking:{
 
-"Producer-Name":"String",
+"bookinDate":"2-07-2019",
 
-"Contact-Number":"Number",
+"duration":"three month",
 
-"Address":"String",
+"cardHolderName":"Priya Sharma",
 
-"Bank-Account":"String",
-"Tax-Info":"String"
+"cardNumber":"**** **** **** ****",
+
+"cardExpiryDate":"2-07-2028",
+
+"cardCVV":"Number"
+}
+
+## **Media-Producer-Details**
+MediaProducer:{
+
+"Producer-Name":"abhi sharma",
+
+"producerEmailId":"abhi123@gmail.com",
+
+"producerPassword":"*****",
+
+"prodecerContact":"8989898989",
+
+"bankNamw":"SBI",
+
+"producerBankAccountNo":"**********",
+
 }
 ## **Uploading-Details**
-Uploading-Details:{
+Resource:{
+
 "Catalogue":{
-"Title":"String",
-"Category":"String",
-"Synopsis":"String",
-"Genre":"String",
-"Language":"string",
-"Release-Date":"Date",
-"Image":"byte[]"
+
+"Title":"Dil Dosti Dance",
+
+"Category":"Romantic",
+
+"Synopsis":"",
+
+"Genre":"Romantic",
+
+"Language":"Hindi",
+
+"Release-Date":"02-07-2019",
+
+"posterImage":"byte[]"
 }
+
 Cast&Crew:{
-"Creator":"String"
+
+"Creator":"YesRaj"
+
 "Crew":{
+
 "Name"":"String",
+
 "Role":"String"
+
 }
+
 "Cast":{
+
 "Name":"String",
+
 "Character":"String"
 }
 }
-"Video-Asset":
-{"Video-File":
-{
+"Video-Asset":{
+
 "Video":"File"
-}
+
 "Caption":{
+
+[
 "Caption":"String",
+
 "Language":"String"
+]
 }
+
 "Trailer":{
-"Trailer":"File"
+
+"Trailer":"True"
 }
 }
+
 "Availability":
 {
+
+"videoType":"freeVideo",
+
+"pricingModel":"3Months"
 
 }
 ## **Stakeholder**
