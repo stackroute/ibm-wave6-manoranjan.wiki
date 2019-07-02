@@ -29,7 +29,7 @@ User-Info:
 ## **Package-Payment**
 Payment:{
 
-"Card-Holder-Name":"String",
+"Card-Holder-Name":"Priya Sharma",
 
 "Card-Number":"String",
 
