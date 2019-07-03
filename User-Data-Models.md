@@ -46,9 +46,5 @@ Login:{
 
 }
 
-## **Stakeholder**
-* User
-* Producer
-* Advertiser
-* Government
+
 
