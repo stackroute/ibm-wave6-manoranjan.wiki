@@ -10,14 +10,31 @@ User-Info:
 
 "Age":"24",
 
-"Interest":["Horror","comedy"],
+"genre":["Horror","comedy"],
 
 "mobileNo":"8889996677",
 
 "emailId":"priya123@gmail.com",
 
-"password":"********"
+}
 
+Booking:{
+
+"emailId":"priya123@gmail.com",
+
+"bookingId":1,
+
+"bookinDate":"2-07-2019",
+
+"duration":3,
+
+"cardHolderName":"Priya Sharma",
+
+"cardNumber":"**** **** **** ****",
+
+"cardExpiryDate":"07-28",
+
+"cardCVV":821
 }
 
 ##  **User-Verification**
@@ -29,104 +46,6 @@ Login:{
 
 }
 
-## **Package-Booking**
-Booking:{
-
-"bookinDate":"2-07-2019",
-
-"duration":"three month",
-
-"cardHolderName":"Priya Sharma",
-
-"cardNumber":"**** **** **** ****",
-
-"cardExpiryDate":"2-07-2028",
-
-"cardCVV":"Number"
-}
-
-## **Media-Producer-Details**
-MediaProducer:{
-
-"Producer-Name":"abhi sharma",
-
-"producerEmailId":"abhi123@gmail.com",
-
-"producerPassword":"*****",
-
-"prodecerContact":"8989898989",
-
-"bankNamw":"SBI",
-
-"producerBankAccountNo":"**********",
-
-}
-## **Uploading-Details**
-Resource:{
-
-"Catalogue":{
-
-"Title":"Dil Dosti Dance",
-
-"Category":"Romantic",
-
-"Synopsis":"",
-
-"Genre":"Romantic",
-
-"Language":"Hindi",
-
-"Release-Date":"02-07-2019",
-
-"posterImage":"byte[]"
-}
-
-Cast&Crew:{
-
-"Creator":"YesRaj"
-
-"Crew":{
-
-"Name"":"String",
-
-"Role":"String"
-
-}
-
-"Cast":{
-
-"Name":"String",
-
-"Character":"String"
-}
-}
-"Video-Asset":{
-
-"Video":"File"
-
-"Caption":{
-
-[
-"Caption":"String",
-
-"Language":"String"
-]
-}
-
-"Trailer":{
-
-"Trailer":"True"
-}
-}
-
-"Availability":
-{
-
-"videoType":"freeVideo",
-
-"pricingModel":"3Months"
-
-}
 ## **Stakeholder**
 * User
 * Producer
