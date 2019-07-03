@@ -43,9 +43,9 @@ Resource:{
 
 "Cast":{
 
-"realName":"String",
+"realName":"pulkit",
 
-"screenName":"String"
+"screenName":"police"
 
 }
 
@@ -61,10 +61,6 @@ Resource:{
 
 "Trailer":"True"
 
-{
-
 "videoType":"freeVideo",
-
-"pricingModel":"3Months"
 
 }
