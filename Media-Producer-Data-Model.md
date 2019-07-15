@@ -33,7 +33,7 @@ Media{
 
     "mediaLanguage":"Hindi",
 
-    "mediaReleaseDate":"2012-01-30",
+    "mediaReleaseDate":"2019-07-15T00:00:00.000+0000",
 
     "mediaPosterUrl":"http://www.google.com",
 
