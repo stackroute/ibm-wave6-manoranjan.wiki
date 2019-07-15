@@ -14,7 +14,8 @@ MediaProducer:{
 "producerBankAccountNo":"**********",
 
 }
-standaloneMedia{
+
+Media{
 
     "mediaTitle":"2 states",
 
