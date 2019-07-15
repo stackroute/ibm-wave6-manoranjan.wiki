@@ -63,8 +63,11 @@ Media{
     "mediaType":"Free"
 
 }
+
 EpisodicMedia
+
 {
+
    "episodicTitle": "Yeh rishta",
 
    "episodicCategory": "tv serial",
