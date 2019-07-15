@@ -14,6 +14,42 @@ MediaProducer:{
 "producerBankAccountNo":"**********",
 
 }
+standaloneMedia{
+private String mediaTitle;
+" mediaCategory":"",
+" mediaSynopsis":"",
+"mediaGenre":[],
+"mediaLanguage":"",
+"mediaReleaseDate":"",
+"mediaPosterUrl":"",
+"mediaStudioName":"",
+"mediaCrew":[],
+"mediaCast":[],
+"mediaUrl":"",
+"mediaTrailerUrl":"",
+"mediaType":""
+}
+EpisodicMedia{
+" episodicTitle":"",
+" episodicCategory":"",
+"episodicSynopsis":"",
+"episodicGenre":[],
+"episodicLanguage":"",
+"episodicReleaseDate":"",
+"episodicPosterUrl":"",
+"episodicStudioName":"",
+"episodicCrew":[],
+" episodicCast":[],
+"episodeList":[],
+"episodicType":""
+
+}
+Episode{
+"episodeUrl":"",
+"episodePosterUrl":"",
+"episodeDescription":"",
+
+}
 
 Resource:{
 
@@ -35,9 +71,9 @@ Resource:{
 
 "Crew":{
 
-["Name"":" ",
+["crewName"":" ",
 
-"Role":" "]
+"crewRole":" "]
 
 }
 
