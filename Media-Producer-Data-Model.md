@@ -24,8 +24,11 @@ Media{
     "mediaSynopsis":"Love story",
 
     "mediaGenre":[
+        
         "Action",
+
         "Romantic"
+
         ],
 
     "mediaLanguage":"Hindi",
@@ -41,12 +44,15 @@ Media{
         "crewName":"Venkat Kuncham",
 
         "crewRole":"Director"
+
     },
+
     {
 
         "crewName":"Chetan Bhagat",
 
         "crewRole":"Writer"
+
     }],
 
     "mediaCast":[{
@@ -81,32 +87,43 @@ EpisodicMedia
 
    "episodicLanguage": "Hindi",
 
-   "episodicReleaseDate": "2019-07-15T00:00:00.000+0000",
-
    "episodicPosterUrl": "https://www.goole.com",
 
    "episodicStudioName": "red chillies",
 
    "episodicCrew": [
+
        {
            "crewName": "Romesh",
 
            "crewRole": "Director"
+
        }
+
    ],
+
    "episodicCast": [
+
        {
+
            "screenName": "Naira",
+
            "realName": "Shivangi"
+
        },
+
        {
+
            "screenName": "Kartik",
 
            "realName": "Mohsin"
+
        }
+
    ],
 
    "episodeList": [
+
        {
            "episodeNo": 1,
 
@@ -114,9 +131,12 @@ EpisodicMedia
 
            "episodePosterUrl": "abc.jpg",
 
-           "episodeDescription": "naira meets kartik"
+           "episodeDescription": "naira meets kartik",
+
+           "episodeReleaseDate": "2019-07-15T00:00:00.000+0000"
 
        },
+
        {
 
            "episodeNo": 2,
@@ -125,11 +145,15 @@ EpisodicMedia
 
            "episodePosterUrl": "abcd.jpg",
 
-           "episodeDescription": "naira meets kartik again"
+           "episodeDescription": "naira meets kartik again",
+
+           "episodeReleaseDate": "2019-07-15T00:00:00.000+0000"
 
        }
+
    ],
 
    "episodicType": "Free"
+
 }
 
