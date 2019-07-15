@@ -16,31 +16,50 @@ MediaProducer:{
 }
 standaloneMedia{
 
-private String mediaTitle;
+    "mediaTitle":"2 states",
 
-" mediaCategory":"",
+    "mediaCategory":"Standalone",
 
-" mediaSynopsis":"",
+    "mediaSynopsis":"Love story",
 
-"mediaGenre":[],
+    "mediaGenre":[
+        "Action",
+        "Romance"
+        ],
 
-"mediaLanguage":"",
+    "mediaLanguage":"Hindi",
 
-"mediaReleaseDate":"",
+    "mediaReleaseDate":"2012-01-30",
 
-"mediaPosterUrl":"",
+    "mediaPosterUrl":"http://www.google.com",
 
-"mediaStudioName":"",
+    "mediaStudioName":"Red Chillies Entertainment",
 
-"mediaCrew":[],
+    "mediaCrew":[{
 
-"mediaCast":[],
+        "crewName":"Venkat Kuncham",
 
-"mediaUrl":"",
+        "crewRole":"Director"
+    },
+    {
 
-"mediaTrailerUrl":"",
+        "crewName":"Chetan Bhagat",
 
-"mediaType":""
+        "crewRole":"Writer"
+    }],
+
+    "mediaCast":[{
+
+        "screenName":"Krish",
+
+        "realName":"Arjun"
+    }],
+
+    "mediaUrl":"rtmp://localhost:1935/vod/mp4:The_Powerpuff_Girls.mp4",
+
+    "mediaTrailerUrl":"rtmp://localhost:1935/vod/mp4:Tom.mp4",
+
+    "mediaType":"Free"
 
 }
 EpisodicMedia{
