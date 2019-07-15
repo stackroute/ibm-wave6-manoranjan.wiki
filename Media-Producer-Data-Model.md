@@ -62,41 +62,71 @@ standaloneMedia{
     "mediaType":"Free"
 
 }
-EpisodicMedia{
+EpisodicMedia
+{
+   "episodicTitle": "Yeh rishta",
 
-" episodicTitle":"",
+   "episodicCategory": "tv serial",
 
-" episodicCategory":"",
+   "episodicSynopsis": "tv serial on star plus",
 
-"episodicSynopsis":"",
+   "episodicGenre": [
 
-"episodicGenre":[],
+       "Romantic"
+   ],
 
-"episodicLanguage":"",
+   "episodicLanguage": "Hindi",
 
-"episodicReleaseDate":"",
+   "episodicReleaseDate": "2019-07-15T00:00:00.000+0000",
 
-"episodicPosterUrl":"",
+   "episodicPosterUrl": "https://www.goole.com",
 
-"episodicStudioName":"",
+   "episodicStudioName": "red chillies",
 
-"episodicCrew":[],
+   "episodicCrew": [
+       {
+           "crewName": "Romesh",
 
-" episodicCast":[],
+           "crewRole": "Director"
+       }
+   ],
+   "episodicCast": [
+       {
+           "screenName": "Naira",
+           "realName": "Shivangi"
+       },
+       {
+           "screenName": "Kartik",
 
-"episodeList":[],
+           "realName": "Mohsin"
+       }
+   ],
 
-"episodicType":""
+   "episodeList": [
+       {
+           "episodeNo": 1,
 
-}
-Episode{
+           "episodeUrl": "rtmp://localhost:1935/vod/mp4:yrkkh1.mp4",
 
-"episodeUrl":"",
+           "episodePosterUrl": "abc.jpg",
 
-"episodePosterUrl":"",
+           "episodeDescription": "naira meets kartik"
 
-"episodeDescription":"",
+       },
+       {
 
+           "episodeNo": 2,
+
+           "episodeUrl": "rtmp://localhost:1935/vod/mp4:yrkkh2.mp4",
+
+           "episodePosterUrl": "abcd.jpg",
+
+           "episodeDescription": "naira meets kartik again"
+
+       }
+   ],
+
+   "episodicType": "Free"
 }
 
 Resource:{
