@@ -19,13 +19,13 @@ Media{
 
     "mediaTitle":"2 states",
 
-    "mediaCategory":"Standalone",
+    "mediaCategory":"Movie",
 
     "mediaSynopsis":"Love story",
 
     "mediaGenre":[
         "Action",
-        "Romance"
+        "Romantic"
         ],
 
     "mediaLanguage":"Hindi",
