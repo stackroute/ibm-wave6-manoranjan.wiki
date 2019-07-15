@@ -55,9 +55,9 @@ standaloneMedia{
         "realName":"Arjun"
     }],
 
-    "mediaUrl":"rtmp://localhost:1935/vod/mp4:The_Powerpuff_Girls.mp4",
+    "mediaUrl":"rtmp://localhost:1935/vod/mp4:abc.mp4",
 
-    "mediaTrailerUrl":"rtmp://localhost:1935/vod/mp4:Tom.mp4",
+    "mediaTrailerUrl":"rtmp://localhost:1935/vod/mp4:abc.mp4",
 
     "mediaType":"Free"
 
